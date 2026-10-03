@@ -1,18 +1,20 @@
 **[Signal Radar](Home)**
 
-**Minecraft 1.21.1 (NeoForge)**
-- [Overview](1.21.1-NeoForge)
+**Guides & Reference**
 - [Getting Started](1.21.1-Getting-Started)
-- [Tiers and Modules](1.21.1-Tiers-and-Modules)
+- [Tiers & Modules](1.21.1-Tiers-and-Modules)
 - [Addons](1.21.1-Addons)
-- [Display and Controls](1.21.1-Display-and-Controls)
-- [Targets](1.21.1-Targets)
+- [Display & Controls](1.21.1-Display-and-Controls)
+- [Targets & Datapacks](1.21.1-Targets)
 - [Configuration](1.21.1-Configuration)
 - [Commands](1.21.1-Commands)
-- [KubeJS](1.21.1-KubeJS)
-- [Custom Addons](1.21.1-Custom-Addons)
-- [Mod API](1.21.1-Mod-API)
 - [Compatibility](1.21.1-Compatibility)
 
-**Minecraft 1.20.1 (Forge)**
-- [In production](1.20.1-Forge)
+**Scripting & Mod API**
+- [KubeJS Integration](1.21.1-KubeJS)
+- [Custom Addons](1.21.1-Custom-Addons)
+- [Java Mod API](1.21.1-Mod-API)
+
+**Version Overviews**
+- [Minecraft 1.20.1 (Forge)](1.20.1-Forge)
+- [Minecraft 1.21.1 (NeoForge)](1.21.1-NeoForge)
