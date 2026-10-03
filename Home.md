@@ -7,6 +7,6 @@ Signal Radar is a handheld radar for Minecraft with the screen drawn on the devi
 | Minecraft | Loader | Status | Documentation |
 |---|---|---|---|
 | 1.21.1 | NeoForge | **Current**, complete | [1.21.1-NeoForge](1.21.1-NeoForge) |
-| 1.20.1 | Forge | **In production** (port in progress, not released) | [1.20.1-Forge](1.20.1-Forge) |
+| 1.20.1 | Forge | **Current**, complete | [1.20.1-Forge](1.20.1-Forge) |
 
 Start with [1.21.1 Getting Started](1.21.1-Getting-Started) if you are a player, or [1.21.1 Targets](1.21.1-Targets) and [1.21.1 KubeJS](1.21.1-KubeJS) if you build modpacks.
